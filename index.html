@@ -1,49 +1,34 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-  <head>
-    <meta charset="UTF-8">
-    <title>happy new year | Pure CSS</title>
-    <meta name="viewport" content="width=1000, user-scalable=no"><link rel="stylesheet" href="https://public.codepenassets.com/css/normalize-5.0.0.min.css">
-<link rel="stylesheet" href="./style.css">
-
-  </head>
-    
-  <body>
-  <video autoplay muted loop id="bg-video">
-    <source src="trTZO2dSF5uSvlz_Car-Drift-Fhd_2_103135.mp4" type="video/mp4">
-  </video>
-  <div class="feliz">Happy new year Friends  </div>
-<div class="ano_novo">
-  <span>202</span>
-  <span class="seis">5</span>
-  <span class="sete">6</span>
-  <div class="balao"></div>
-</div>
-<div class="fogos">
-  <div class="f1">
-    <span><i></i></span>
-    <span><i></i></span>
-    <span><i></i></span>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A responsive CSS car and fireworks animation celebrating the New Year.">
+<title>Happy New Year | Car Animation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="scene">
+  <div class="fogos" aria-hidden="true">
+    <div class="f1"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="f2"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="f3"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="f4"><span></span><span></span><span></span><span></span><span></span><span></span></div>
   </div>
-  <div class="f2">
-    <span><i></i></span>
-    <span><i></i></span>
-    <span><i></i></span>
+  <div class="greeting">
+    <p class="eyebrow">A midnight drive · 2026</p>
+    <h1 class="feliz">Happy New Year<span>Friends</span></h1>
+    <p class="ano_novo" aria-label="2025 to 2026"><span>202</span><span class="year-end"><span class="seis" aria-hidden="true">5</span><span class="sete" aria-hidden="true">6</span></span></p>
+    <p class="wish">Here's to new roads, new adventures and brighter horizons.</p>
+    <button id="motion" type="button" hidden aria-pressed="false">Pause animation</button>
   </div>
-  <div class="f3">
-    <span><i></i></span>
-    <span><i></i></span>
-    <span><i></i></span>
+  <div class="road" aria-hidden="true">
+    <div class="road-lines"></div>
+    <div class="car"><div class="roof"></div><div class="cabin"></div><div class="bodywork"></div><div class="lamp"></div><div class="wheel left"></div><div class="wheel right"></div></div>
+    <span class="shadow"></span>
   </div>
-  <div class="f4">
-    <span><i></i></span>
-    <span><i></i></span>
-    <span><i></i></span>
-  </div>
-</div>
-<a href="https://www.instagram.com/?utm_source=pwa_homescreen&__pwa=1" class="author">Patil Gaurav</a>
-    
-  </body>
-  
+  <footer>Front-end animation by <a href="https://github.com/T2503BCA0053">Gaurav Patil</a>.</footer>
+</main>
+<script src="app.js" defer></script>
+</body>
 </html>
